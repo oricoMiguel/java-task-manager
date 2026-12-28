@@ -79,4 +79,6 @@ Os dados continuam salvos no volume persistente do Docker.
 
 ---
 
-\<p align="center">   Desenvolvido com dedicação e aprendizado contínuo. \</p>
+<p align="center">
+  Desenvolvido com dedicação e aprendizado contínuo.
+</p>
