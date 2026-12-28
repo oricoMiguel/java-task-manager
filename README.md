@@ -1,16 +1,17 @@
 # Task Manager
 
 <p align="center">
-  <img src="assets/banner.png" alt="Telas do Task Manager" width="100%">
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Java-21-orange?logo=openjdk" alt="Java 21">
   <img src="https://img.shields.io/badge/Spring%20Boot-4.2.0-6DB33F?logo=springboot" alt="Spring Boot">
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react" alt="React">
   <img src="https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql" alt="MySQL">
   <img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker" alt="Docker">
 </p>
+
+<p align="center">
+  <img src="assets/banner.png" alt="Telas do Task Manager" width="100%">
+</p>
+
 
 Aplicação full stack para organizar e acompanhar tarefas, com API REST em Spring Boot, interface em React e dados persistidos em MySQL.
 
