@@ -2,7 +2,7 @@ package com.taskmanager.task_manager.controller;
 
 
 import java.util.List;
-
+import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -19,6 +19,7 @@ import com.taskmanager.task_manager.dto.TarefaUpdateDTO;
 import com.taskmanager.task_manager.model.Tarefa;
 import com.taskmanager.task_manager.service.TarefaService;
 
+@CrossOrigin(origins = "http://localhost:5173")
 @RestController
 @RequestMapping("/tarefas")
 public class TarefaController {
